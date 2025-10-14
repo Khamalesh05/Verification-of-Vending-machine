@@ -1,0 +1,23 @@
+`ifdef vend0
+`include "vend/vend.sv"
+`elsif vend1
+`include "vend/vend1.svp"
+`elsif vend2
+`include "vend/vend2.svp"
+`elsif vend3
+`include "vend/vend3.svp"
+`elsif vend4
+`include "vend/vend4.svp"
+`elsif vend5
+`include "vend/vend5.svp"
+`elsif vend6
+`include "vend/vend6.svp"
+`elsif vend7
+`include "vend/vend7.svp"
+`elsif vend8
+`include "vend/vend8.svp"
+`elsif vend9
+`include "vend/vend9.svp"
+`else
+`include "vend/vend10.svp"
+`endif
